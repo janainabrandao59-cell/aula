@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubra o estilo de vida de Tokyo - moda, cultura, tecnologia e muito mais. Tudo sobre o Japão moderno em um só lugar.">
+    <meta name="keywords" content="Tokyo, Japão, cultura japonesa, moda, tecnologia, anime, drift">
+    <meta name="author" content="Janaina Brandão">
+    <meta name="theme-color" content="#e93737">
+    <title>Tokyo Lifestyle - Moda, Cultura e Tecnologia Japonesa</title>
+    <link rel="stylesheet" href="landingpage.css">
+    <link rel="icon" type="image/x-icon" href="/favicon.icon">
+</head>
+
+<body>
+    <header class="topo" role="banner">
+        <div class="logo-area">
+            <img src="https://picsum.photos/seed/geek/64" alt="Tokyo Lifestyle - Logo" width="64" height="64">
+            <strong class="marca">Tokyo Lifestyle</strong>
+        </div>
+        <nav class="menu" role="navigation" aria-label="Menu principal">
+            <a class="menu-link" href="#inicio">Início</a>
+            <a class="menu-link" href="#conheca">Conheça</a>
+            <a class="menu-link" href="#galeria">Galeria</a>
+            <a class="menu-link" href="#moda">Moda</a>
+            <a class="menu-link" href="#cultura">Cultura</a>
+            <a class="menu-btn" href="#contatos">Contatos</a>
+        </nav>
+    </header>
+
+    <main class="conteudo" role="main">
+        <section id="inicio" class="secao-hero" aria-labelledby="titulo-hero">
+            <div class="hero-caixa">
+                <h1 id="titulo-hero" class="titulo-hero">
+                    Entre no <span class="texto-neon">Tokyo Life</span> com estilo
+                </h1>
+                <p class="subtitulo-hero">
+                    Lifestyle, Moda & Cultura Japonesa - tudo em um só lugar.
+                </p>
+                
+                <form id="form-newsletter" class="form-linha" method="POST" aria-labelledby="lbl-email">
+                    <label id="lbl-email" class="form-label" for="email-newsletter">
+                        Assine a newsletter:
+                    </label>
+                    <input id="email-newsletter" class="form-input" 
+                           type="email" 
+                           placeholder="seu@email.com" 
+                           required 
+                           aria-required="true">
+                    <button class="btn-primario" type="submit">Quero receber</button>
+                </form>
+
+                <aside class="hero-aside" aria-label="Destaques">
+                    <ul class="lista-destaques" role="list">
+                        <li class="lista-item">(≧∇≦)ﾉ Tokyo City</li>
+                        <li class="lista-item">☆*: .｡. o(≧▽≦)o .｡.:*☆ Moda</li>
+                        <li class="lista-item">(✿◡‿◡) Cultura</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="conheca" class="secao" aria-labelledby="titulo-conheca">
+            <header class="secao-header">
+                <h2 id="titulo-conheca">Conheça o Japão Autêntico</h2>
+                <p class="descricao">Descubra as tradições e a modernidade que fazem do Japão um país único.</p>
+            </header>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Tradição Milenar</h3>
+                    <p>Explore os templos históricos, cerimônias do chá e festivais que preservam a cultura japonesa há séculos.</p>
+                </div>
+                <div class="card">
+                    <h3>Tecnologia de Ponta</h3>
+                    <p>Mergulhe no mundo da inovação com robótica, transportes futuristas e a vibrante cibercultura de Tóquio.</p>
+                </div>
+                <div class="card">
+                    <h3>Gastronomia Única</h3>
+                    <p>Do sushi aos ramen, descubra a rica culinária japonesa que conquistou o mundo com seus sabores refinados.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="secao" aria-labelledby="titulo-galeria">
+            <header class="secao-header">
+                <h2 id="titulo-galeria">O Japão Hi-Tech e Pop</h2>
+                <p class="descricao">Eventos, Drift, Animes.</p>
+            </header>
+            
+            <div class="grid-3" role="grid" aria-label="Galeria de imagens">
+                <figure class="fig" role="gridcell">
+                    <img class="fig-img" 
+                         src="sky.jpg" 
+                         alt="Cena urbana de Tokyo com estilo anime" 
+                         loading="lazy">
+                    <figcaption class="fig-cap">Cidade #1</figcaption>
+                </figure>
+                
+                <figure class="fig" role="gridcell">
+                    <img class="fig-img" 
+                         src="redgirl.jpg" 
+                         alt="Poster retro da cultura japonesa" 
+                         loading="lazy">
+                    <figcaption class="fig-cap">Cultura #02</figcaption>
+                </figure>
+                
+                <figure class="fig" role="gridcell">
+                    <img class="fig-img" 
+                         src="piloto.jpg" 
+                         alt="Cena geek e tecnológica de Tokyo" 
+                         loading="lazy">
+                    <figcaption class="fig-cap">Universo Geek #03</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="moda" class="secao" aria-labelledby="titulo-moda">
+            <header class="secao-header">
+                <h2 id="titulo-moda">Moda Japonesa</h2>
+                <p class="descricao">Do tradicional ao vanguardista, explore as tendências que definem o estilo japonês.</p>
+            </header>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Estilos Urbanos</h3>
+                    <p>Descubra as tendências de Harajuku, Shibuya e os diferentes estilos que fazem de Tóquio uma capital da moda.</p>
+                </div>
+                <div class="card">
+                    <h3>Tradição Modernizada</h3>
+                    <p>Como o kimono e o yukata se reinventam no século XXI, mantendo a essência com um toque contemporâneo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="cultura" class="secao" aria-labelledby="titulo-cultura">
+            <header class="secao-header">
+                <h2 id="titulo-cultura">Cultura Pop Japonesa</h2>
+                <p class="descricao">Anime, mangá, música e entretenimento que conquistaram o mundo.</p>
+            </header>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Anime & Mangá</h3>
+                    <p>Explore o universo dos animes e mangás que se tornaram fenômenos globais, influenciando gerações.</p>
+                </div>
+                <div class="card">
+                    <h3>J-Music & Entretenimento</h3>
+                    <p>Da J-Pop aos videogames, descubra as produções culturais que definem o Japão contemporâneo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="midia" class="secao" aria-labelledby="titulo-midia">
+            <header class="secao-header">
+                <h2 id="titulo-midia">Shibuya</h2>
+                <p class="descricao">Um dos principais centros comerciais e financeiros do mundo</p>
+            </header>
+            <div class="midia-caixa">
+                <img class="img" controls poster="anime wallpaper.jpg">
+                    <source src="" type="img.jpg">
+                
+          <figure class="fig">
+    <img class="fig-img" 
+         src="anime wallpaper.jpg" 
+         alt="Cruzamento de Shibuya em Tokyo - multidão atravessando no famoso cruzamento scramble" 
+         loading="lazy">
+    <figcaption class="fig-cap">Cruzamento de Shibuya - O coração de Tokyo</figcaption>
+    
+       
+        <p class="detalhes-texto">
+            O famoso cruzamento de Shibuya, um dos mais movimentados do mundo, 
+            onde milhares de pessoas atravessam simultaneamente. 
+            Ao fundo, as icônicas telas de LED e o movimento constante da cidade.
+        </p>
+    </details>
+</figure>
+                </details>
+            </div>
+        </section>
+
+        <section id="contatos" class="secao" aria-labelledby="titulo-contatos">
+            <header class="secao-header">
+                <h2 id="titulo-contatos">Entre em Contato</h2>
+                <p class="descricao">Tem dúvidas ou quer compartilhar sua experiência com a cultura japonesa?</p>
+            </header>
+            <div class="contato-caixa">
+                <form class="form-contato" method="POST">
+                    <div class="form-grupo">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="email-contato">E-mail:</label>
+                        <input type="email" id="email-contato" name="email" required>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primario">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="footer-conteudo">
+            <p>❤️ 2025 - Feito por Janaina Brandão</p>
+            <p>Tokyo Lifestyle - Todos os direitos reservados</p>
+        </div>
+    </footer>
+</body>
+</html>
